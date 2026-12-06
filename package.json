@@ -1,5 +1,5 @@
 {
-  "name": "@example/blog",
+  "name": "astro-blog",
   "type": "module",
   "version": "0.0.1",
   "private": true,
@@ -21,5 +21,6 @@
   },
   "allowScripts": {
     "esbuild": true
-  }
+  },
+  "description": "个人博客（Astro），非 npm 发布包"
 }
